@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Demo Online Shop</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f5f5f5;
+      text-align: center;
+    }
+    .container {
+      max-width: 600px;
+      margin: 40px auto;
+      background: white;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+    img {
+      width: 200px;
+    }
+    .price {
+      color: green;
+      font-size: 24px;
+      font-weight: bold;
+    }
+    button {
+      margin: 10px;
+      padding: 10px 15px;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+    .btn1 { background: #007bff; color: white; }
+    .btn2 { background: #28a745; color: white; }
+    .btn3 { background: #ffc107; }
+    #output {
+      margin-top: 20px;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+
+<div class="container">
+  <h1>Toko Online Demo</h1>
+  <img src="https://via.placeholder.com/200" alt="Produk HP">
+  <h2>Smartphone Spek Tinggi</h2>
+  <p>RAM 12GB | Storage 256GB | Kamera 108MP</p>
+  <p class="price">Rp 5.000.000</p>
+
+  <h3>Pilih Metode:</h3>
+  <button class="btn1" onclick="transfer()">Transfer</button>
+  <button class="btn2" onclick="testimoni()">Lihat Testimoni</button>
+  <button class="btn3" onclick="cod()">COD</button>
+
+  <div id="output"></div>
+</div>
+
+<script>
+function transfer() {
+  document.getElementById("output").innerText =
+    "Silakan transfer ke rekening resmi toko (ini hanya demo).";
+}
+
+function testimoni() {
+  document.getElementById("output").innerText =
+    "Testimoni: Pelayanan cepat, barang original!";
+}
+
+function cod() {
+  document.getElementById("output").innerText =
+    "COD tersedia di area tertentu (demo).";
+}
+</script>
+
+</body>
+</html>
